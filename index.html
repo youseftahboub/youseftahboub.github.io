@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Yousef Tahboub · Résumé</title>
-<meta name="description" content="Interactive résumé of Yousef Tahboub: Service Desk Supervisor at Montclair State University and M.S. Cybersecurity candidate.">
+<meta name="description" content="Interactive résumé of Yousef Tahboub: Information Security intern and IT Service Desk Supervisor at Montclair State University, M.S. Cybersecurity candidate.">
 <meta name="author" content="Yousef Tahboub">
 <meta name="theme-color" content="#0c0a0b">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <!-- Link previews (LinkedIn, iMessage, Slack) -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yousef Tahboub · Interactive Résumé">
-<meta property="og:description" content="Service Desk Supervisor at Montclair State · M.S. Cybersecurity candidate · 3 arXiv preprints.">
+<meta property="og:description" content="Information Security intern and IT Service Desk Supervisor at Montclair State · M.S. Cybersecurity candidate · 3 arXiv preprints.">
 <meta property="og:image" content="https://youseftahboub.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -201,6 +201,8 @@ h1,h2,h3{text-wrap:balance;margin:0}
 .mission .see:hover{background:var(--ink)}
 .mission:nth-child(even) .see:hover{background:var(--paper);color:var(--ink)}
 .mission.edu{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 2px var(--paper)}
+.m-skills{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.m-skills span{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;padding:3px 9px;border:1.5px solid currentColor;transform:skewX(-10deg)}
 .mission.flash{animation:flash 1.1s ease-out}
 @keyframes flash{0%,40%{outline:4px solid var(--red);outline-offset:4px}100%{outline:4px solid transparent;outline-offset:10px}}
 .subhead{font-family:var(--f-serif);font-size:30px;margin:26px 0 4px;color:var(--red)}
@@ -271,6 +273,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
 .tl-lab{display:grid;align-content:center;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;line-height:1.35;color:var(--ash);padding-right:12px;min-height:46px}
 .tl-lab b{font-family:var(--f-body);font-size:15px;letter-spacing:0;color:var(--paper)}
 .tl-track{position:relative;min-height:46px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/34 - 1px),#2a2225 calc(100%/34 - 1px) calc(100%/34))}
+.tl-out{position:absolute;top:50%;transform:translate(calc(-100% - 10px),-50%);font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;white-space:nowrap;color:var(--paper);pointer-events:none}
 .tl-bar{position:absolute;top:6px;bottom:6px;display:flex;align-items:center;padding:0 14px;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;white-space:nowrap;overflow:hidden;background:var(--paper);color:var(--ink);clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%);transition:transform .15s}
 .tl-bar.live{background:var(--red);color:var(--paper);clip-path:polygon(8px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)}
 .tl-bar:hover,.tl-bar:focus-visible{transform:translateY(-3px) scale(1.03)}
@@ -391,7 +394,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
 
 /* recruiter mode */
 .rec{position:fixed;inset:0;z-index:57;overflow-y:auto;overflow-x:hidden;
-  padding-block:calc(14px + env(safe-area-inset-top,0px)) calc(64px + env(safe-area-inset-bottom,0px));
+  padding-block:calc(12px + env(safe-area-inset-top,0px)) calc(52px + env(safe-area-inset-bottom,0px));
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .rec-bg{position:fixed;inset:0;background:var(--red);z-index:-1}
 .rec-bg::before{content:"";position:absolute;inset:0;background:var(--ink);clip-path:polygon(0 0,34% 0,18% 100%,0 100%)}
@@ -415,7 +418,8 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
 .sh-cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px 34px;margin-top:12px}
 .sh-side{display:grid;gap:10px;align-content:start}
 .sh-h{display:inline-block;margin:0 0 10px;font-family:var(--f-display);font-weight:400;font-size:15px;letter-spacing:.08em;background:var(--ink);color:var(--paper);padding:3px 12px 4px;transform:skewX(-12deg);box-shadow:4px 4px 0 var(--red)}
-.sh-list{display:grid;gap:8px}
+.sh-list{display:grid;gap:5px}
+.sh-sk{font-style:normal;color:var(--ink)}
 .sh-jt{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
 .sh-jt b{font-size:15.5px;line-height:1.25}
 .sh-d{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;color:var(--red);white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -657,10 +661,10 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
     <section class="sec" data-sec="home" hidden>
       <div class="home-top">
       <div class="hero">
-        <p class="hero-eye rise" style="--i:0">SERVICE DESK SUPERVISOR · M.S. CYBERSECURITY CANDIDATE</p>
+        <p class="hero-eye rise" style="--i:0">INFORMATION SECURITY INTERN · M.S. CYBERSECURITY CANDIDATE</p>
         <h2 class="ransom hero-name rise" data-ransom="YOUSEF" style="--i:1" aria-label="Yousef Tahboub"></h2>
         <div class="ransom hero-name row2 rise" data-ransom="TAHBOUB" style="--i:2" aria-hidden="true"></div>
-        <p class="lede rise" style="--i:3">Yousef enforces identity and access security at <em>Montclair State's service desk</em>, publishes security research, and is finishing an M.S. in Cybersecurity.</p>
+        <p class="lede rise" style="--i:3">Yousef is an <em>information security intern</em> at Montclair State, supervises its IT service desk, publishes security research, and is finishing an M.S. in Cybersecurity.</p>
         <div class="cta rise" style="--i:4">
           <button class="cta-btn" data-jump="timeline">VIEW TIMELINE</button>
           <button class="cta-btn alt" data-jump="intel">SEE MY WORK</button>
@@ -680,7 +684,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
       <div class="status-grid">
         <dl class="file rise" style="--i:9">
           <div><dt>BASE</dt><dd>Clifton, New Jersey</dd></div>
-          <div><dt>CURRENT</dt><dd>Service Desk Supervisor<small>Montclair State University · since Nov 2024</small></dd></div>
+          <div><dt>CURRENT</dt><dd>Information Security Intern<small>Also IT Service Desk Supervisor and IT Desktop Technician · Montclair State University</small></dd></div>
           <div><dt>STUDY</dt><dd>M.S. Cybersecurity<small id="gradCount">Expected May 2027</small></dd></div>
           <div><dt>DEGREE</dt><dd>B.S. Information Technology<small>May 2026 · 3.95 GPA · Dean's List all semesters</small></dd></div>
           <div><dt>CERT</dt><dd>Certified ScrumMaster®<small>Scrum Alliance</small></dd></div>
@@ -795,7 +799,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
     <header class="sh-head">
       <div class="sh-id">
         <h2 class="ransom sh-name" data-ransom="YOUSEF TAHBOUB" aria-label="Yousef Tahboub"></h2>
-        <p class="sh-role">Service Desk Supervisor · M.S. Cybersecurity candidate</p>
+        <p class="sh-role">Information Security Intern · M.S. Cybersecurity candidate</p>
       </div>
       <dl class="sh-contact">
         <dt>EMAIL</dt><dd id="rEmail">youseftahboub@yahoo.com</dd><dd><button class="copy" data-copy="rEmail">COPY</button></dd>
@@ -1258,12 +1262,18 @@ const pct=v=>(v/SPAN*100).toFixed(3)+'%';
 const nowIdx=mi(now.getFullYear(),now.getMonth())+(now.getDate()-1)/31;
 
 const JOBS=[
-  {org:'Montclair State University',role:'Service Desk Supervisor',place:'Montclair, NJ',when:'NOV 2024 — PRESENT',s:mi(2024,10),e:'now',short:'SERVICE DESK SUPERVISOR',art:'night',r:'-.6deg',
-   pts:['Enforce identity-verification and access control policies for password resets and MFA enrollment for 3,600+ users.','Triage and resolve incidents in ServiceNow, escalating account and access issues.','Hire, train, and supervise 30–40 student technicians on identity-verification procedures.','Maintain 30+ knowledge base articles standardizing troubleshooting and access procedures.']},
+  {org:'Montclair State University',role:'IT Desktop Technician',place:'Montclair, NJ',when:'NOV 2026 — PRESENT',s:mi(2026,10),e:'now',short:'DESKTOP TECH',art:'desktop',r:'.4deg',
+   pts:[],skills:['ServiceNow','Digital Imaging']},
+  {org:'Montclair State University',role:'Information Security Intern',place:'Montclair, NJ',when:'SEP 2026 — PRESENT',s:mi(2026,8),e:'now',short:'INFOSEC INTERN',art:'infosec',r:'-.5deg',
+   pts:[],skills:['Google Security','Workday']},
+  {org:'Montclair State University',role:'IT Service Desk Supervisor',place:'Montclair, NJ',when:'DEC 2025 — PRESENT',s:mi(2025,11),e:'now',short:'SERVICE DESK SUPERVISOR',art:'night',r:'-.6deg',
+   pts:['Enforce identity-verification and access control policies for password resets and MFA enrollment for 3,600+ users.','Triage and resolve incidents in ServiceNow, escalating account and access issues.','Hire, train, and supervise 30–40 student technicians on identity-verification procedures.','Maintain 30+ knowledge base articles standardizing troubleshooting and access procedures.'],skills:['ServiceNow','Instructure Canvas']},
   {org:'Pure Technology Inc.',role:'Systems Architecture Intern',place:'Montclair, NJ',when:'JUL 2025 — DEC 2025',s:mi(2025,6),e:mi(2026,0),short:'SYSTEMS INTERN',art:'wire',r:'.5deg',
    pts:['Mapped backend architecture, data flows (DFDs), and database logic in Miro and Figma.','Translated technical requirements into blueprints for non-technical stakeholders and developers.']},
   {org:'Johnson & Johnson',role:'Data Science & Data Engineering Co-op',place:'Raritan, NJ',when:'JAN 2025 — JUN 2025',s:mi(2025,0),e:mi(2025,6),short:'DATA CO-OP',art:'pipeline',r:'-.4deg',
    pts:['Supported availability and reliability of 100+ global enterprise applications.','Managed vendor incidents and service requests from intake to resolution.','Improved operational efficiency through data-driven process improvements.']},
+  {org:'Montclair State University',role:'IT Support Technician',place:'Montclair, NJ',when:'NOV 2024 — DEC 2025',s:mi(2024,10),e:mi(2026,0),short:'SUPPORT TECH',art:'support',r:'.6deg',
+   pts:[],skills:['ServiceNow','Instructure Canvas']},
   {org:'TeamLogic IT',role:'IT Intern',place:'Morris Plains, NJ',when:'AUG 2024 — DEC 2024',s:mi(2024,7),e:mi(2025,0),short:'IT INTERN',art:'cable',r:'.7deg',
    pts:['Built, imaged, and configured Windows workstations to client specifications.','Diagnosed hardware and software issues through a ticketing system and on-site assessments, speeding resolution.']}
 ];
@@ -1289,7 +1299,8 @@ function buildTimeline(){
   [[2025,mi(2025,0)],[2026,mi(2026,0)],[2027,mi(2027,0)]].forEach(([y,v])=>h+=`<span class="tl-yr" style="left:${pct(v)}">${y}</span>`);
   h+=`<span class="tl-yr" style="left:0">AUG '24</span></div>`;
   JOBS.forEach((j,i)=>{const e=j.e==='now'?nowIdx:j.e;const live=j.e==='now';
-    h+=`<div class="tl-lab"><b>${j.org}</b>${j.place.toUpperCase()}</div><div class="tl-track"><button class="tl-bar${live?' live':''}" data-art="${j.art}" style="left:${pct(j.s)};width:${pct(e-j.s)}" title="${j.role} · ${j.when}">${j.short}</button></div>`;});
+    const msu=j.org==='Montclair State University',narrow=(e-j.s)/SPAN<.09;
+    h+=`<div class="tl-lab"><b>${msu?j.role:j.org}</b>${msu?'MONTCLAIR STATE':j.place.toUpperCase()}</div><div class="tl-track">${narrow?`<span class="tl-out" style="left:${pct(j.s)}">${j.short}</span>`:''}<button class="tl-bar${live?' live':''}" data-art="${j.art}" style="left:${pct(j.s)};width:${pct(e-j.s)}" title="${j.role} · ${j.when}" aria-label="${j.role}, ${j.when}">${narrow?'':j.short}</button></div>`;});
   h+=`<div class="tl-lab"><b>Montclair State University</b>DEGREES</div><div class="tl-track">
     <button class="tl-mark dia" data-art="commence" style="left:${pct(mi(2026,4)+.5)}" aria-label="B.S. Information Technology, May 2026"><span>B.S. IT · MAY '26</span></button>
     <button class="tl-mark dia future" data-art="cipher" style="left:${pct(mi(2027,4)+.5)}" aria-label="M.S. Cybersecurity, expected May 2027"><span style="right:0">M.S. · MAY '27</span></button></div>`;
@@ -1304,7 +1315,7 @@ function buildTimeline(){
 function buildMissions(){
   let i=4;
   const add=(box,it,edu)=>{const d=document.createElement('article');d.className='mission rise'+(edu?' edu':'');d.style.cssText=`--mr:${it.r};--i:${i++}`;
-    d.innerHTML=`<span class="when">${it.when}</span><h3>${it.role}</h3><p>${it.org}</p>${it.place?`<span class="meta">${it.place.toUpperCase()}</span>`:''}<ul>${it.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`;
+    d.innerHTML=`<span class="when">${it.when}</span><h3>${it.role}</h3><p>${it.org}</p>${it.place?`<span class="meta">${it.place.toUpperCase()}</span>`:''}${it.pts.length?`<ul>${it.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}${it.skills?`<div class="m-skills">${it.skills.map(k=>`<span>${k}</span>`).join('')}</div>`:''}`;
     if(it.art)d.id='m-'+it.art;box.appendChild(d);};
   JOBS.forEach(it=>add($('#missions'),it,false));
   EDU.forEach(it=>add($('#edu'),it,true));
@@ -1330,7 +1341,7 @@ const STATS=[
 ];
 const SKILLS=[
   ['Security',['Identity & Access Management','Multi-Factor Authentication','Incident Management','Network Security','Cryptography','Phishing Analysis']],
-  ['Tools',['Wireshark','ServiceNow','Duo','Microsoft Authenticator','Cisco VPN','Tableau','Microsoft 365']],
+  ['Tools',['Wireshark','ServiceNow','Google Security','Duo','Microsoft Authenticator','Cisco VPN','Workday','Instructure Canvas','Tableau','Microsoft 365']],
   ['Programming',['Python','Java','C','HTML']],
   ['Certification',['Certified ScrumMaster® · Scrum Alliance']],
   ['Languages',['العربية · Arabic (fluent)','English (fluent)','한국어 · Korean (intermediate)']]
@@ -1375,6 +1386,7 @@ function wipe(mid,opt){
 function show(sec){
   $$('.sec').forEach(s=>{s.hidden=s.dataset.sec!==sec;s.classList.remove('in');});
   const el=$(`.sec[data-sec="${sec}"]`);void el.offsetWidth;el.classList.add('in');
+  if(sec==='timeline'){const tw=el.querySelector('.tl-wrap');if(tw)tw.scrollLeft=tw.scrollWidth;}
   const vh=innerHeight,papers=[...el.querySelectorAll('.feat,.g-head,.mission,.paper,.num-card,.file,.contact,.login,.archive-grid .tile,.subhead')].filter(e=>{const r=e.getBoundingClientRect();return r.height>0&&r.top<vh;}).slice(0,6);
   if(papers.length)SFX.play('flips',{d:papers.map(e=>.18+(parseFloat(getComputedStyle(e).getPropertyValue('--i'))||0)*.07)});
   const t=$('#secTitle');t.hidden=!TITLES[sec];if(TITLES[sec])ransom(t,TITLES[sec]);
@@ -1523,6 +1535,8 @@ const TIPS=[
   'Yousef enforces identity verification for password resets and MFA enrollment for 3,600+ users.',
   'Yousef hires and trains 30–40 student technicians on identity-verification procedures.',
   'Yousef is co-developing a Qwen-based LLM that detects phishing emails and explains the threat.',
+  'Yousef started an Information Security internship at Montclair State in September 2026.',
+  'Yousef started at Montclair State as an IT Support Technician and became IT Service Desk Supervisor in December 2025.',
   'Yousef keeps 30+ knowledge base articles up to date so every fix is done the same way.',
   'Yousef holds a 4.00 GPA in his M.S. in Cybersecurity.',
   'Yousef made the Dean’s List every semester of his B.S. in Information Technology.',
@@ -1566,7 +1580,7 @@ $('#finClose').addEventListener('click',closeFinale);
 
 /* ---------- recruiter mode ---------- */
 function buildRecruiter(){
-  $('#rExp').innerHTML=JOBS.map(j=>`<div><div class="sh-jt"><b>${j.role}</b><span class="sh-d">${j.when}</span></div><div class="sh-org">${j.org} · ${j.place}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div>`).join('');
+  $('#rExp').innerHTML=JOBS.map(j=>`<div><div class="sh-jt"><b>${j.role}</b><span class="sh-d">${j.when}</span></div><div class="sh-org">${j.org} · ${j.place}${j.pts.length?'':`<span class="sh-sk"> · Skills: ${(j.skills||[]).join(', ')}</span>`}</div>${j.pts.length?`<ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul>`:''}</div>`).join('');
   $('#rEdu').innerHTML=EDU.map(j=>`<div><div class="sh-jt"><b>${j.role}</b><span class="sh-d">${j.when}</span></div><div class="sh-org">${j.org} · ${j.place}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div>`).join('');
   $('#rPubs').innerHTML=PUBS.map(p=>`<li><a href="${p.url}" target="_blank" rel="noopener">${p.title}</a><span class="pd">${p.mon} ${p.yr}</span></li>`).join('');
   $('#rSkills').innerHTML=SKILLS.map(([g,items])=>`<dt>${g}</dt><dd>${items.join(', ')}</dd>`).join('');
