@@ -1282,14 +1282,12 @@ const JOBS=[
    pts:['Perform advanced diagnostics, imaging, and deployment of university devices, ensuring correct configuration and data integrity.','Deliver end-to-end support across hardware, software, and peripherals, including desktops, laptops, printers, and A/V equipment.','Manage asset lifecycle tasks such as data transfers, device returns, and inventory tracking in line with IT procedures.'],skills:['ServiceNow','Digital Imaging']},
   {org:'Montclair State University',role:'Information Security Intern',place:'Montclair, NJ',when:'SEP 2026 — PRESENT',s:mi(2026,8),e:'now',short:'INFOSEC INTERN',art:'infosec',r:'-.5deg',
    pts:['Administer Duo MFA in the Duo Admin Panel: verify user identities, update registered phones, and issue Duo passcodes.','Migrate users from SMS passcodes to Duo Push, retiring a weaker second factor.','Tested Workday Student for vulnerabilities and potential attack vectors.'],skills:['Duo Admin','Workday','Google Security']},
-  {org:'Montclair State University',role:'IT Service Desk Supervisor',place:'Montclair, NJ',when:'DEC 2025 — PRESENT',s:mi(2025,11),e:'now',short:'SERVICE DESK SUPERVISOR',art:'night',r:'-.6deg',
+  {org:'Montclair State University',role:'IT Service Desk Supervisor',place:'Montclair, NJ',when:'NOV 2024 — PRESENT',s:mi(2024,10),e:'now',short:'SERVICE DESK SUPERVISOR',art:'night',r:'-.6deg',
    pts:['Enforce identity-verification and access control policies for password resets and MFA enrollment for 3,600+ users.','Triage and resolve incidents in ServiceNow, escalating account and access issues.','Hire, train, and supervise 30–40 student technicians on identity-verification procedures.','Maintain 30+ knowledge base articles standardizing troubleshooting and access procedures.'],skills:['ServiceNow','Instructure Canvas']},
   {org:'Pure Technology Inc.',role:'Systems Architecture Intern',place:'Montclair, NJ',when:'JUL 2025 — DEC 2025',s:mi(2025,6),e:mi(2026,0),short:'SYSTEMS INTERN',art:'wire',r:'.5deg',
    pts:['Mapped backend architecture, data flows (DFDs), and database logic in Miro and Figma.','Translated technical requirements into blueprints for non-technical stakeholders and developers.']},
   {org:'Johnson & Johnson',role:'Data Science & Data Engineering Co-op',place:'Raritan, NJ',when:'JAN 2025 — JUN 2025',s:mi(2025,0),e:mi(2025,6),short:'DATA CO-OP',art:'pipeline',r:'-.4deg',
    pts:['Supported availability and reliability of 100+ global enterprise applications.','Managed vendor incidents and service requests from intake to resolution.','Improved operational efficiency through data-driven process improvements.']},
-  {org:'Montclair State University',role:'IT Support Technician',place:'Montclair, NJ',when:'NOV 2024 — DEC 2025',s:mi(2024,10),e:mi(2026,0),short:'SUPPORT TECH',art:'support',r:'.6deg',
-   pts:[],skills:['ServiceNow','Instructure Canvas']},
   {org:'TeamLogic IT',role:'IT Intern',place:'Morris Plains, NJ',when:'AUG 2024 — DEC 2024',s:mi(2024,7),e:mi(2025,0),short:'IT INTERN',art:'cable',r:'.7deg',
    pts:['Built, imaged, and configured Windows workstations to client specifications.','Diagnosed hardware and software issues through a ticketing system and on-site assessments, speeding resolution.']}
 ];
@@ -1315,7 +1313,7 @@ function buildTimeline(){
   [[2025,mi(2025,0)],[2026,mi(2026,0)],[2027,mi(2027,0)]].forEach(([y,v])=>h+=`<span class="tl-yr" style="left:${pct(v)}">${y}</span>`);
   h+=`<span class="tl-yr" style="left:0">AUG '24</span></div>`;
   JOBS.forEach((j,i)=>{const e=j.e==='now'?nowIdx:j.e;const live=j.e==='now';
-    const msu=j.org==='Montclair State University',narrow=(e-j.s)/SPAN<.09;
+    const msu=j.org==='Montclair State University',narrow=live&&(e-j.s)<7;
     h+=`<div class="tl-lab"><b>${msu?j.role:j.org}</b>${msu?'MONTCLAIR STATE':j.place.toUpperCase()}</div><div class="tl-track">${narrow?`<span class="tl-out" style="left:${pct(j.s)}">${j.short}</span>`:''}<button class="tl-bar${live?' live':''}" data-art="${j.art}" style="left:${pct(j.s)};width:${pct(e-j.s)}" title="${j.role} · ${j.when}" aria-label="${j.role}, ${j.when}">${narrow?'':j.short}</button></div>`;});
   h+=`<div class="tl-lab"><b>Montclair State University</b>DEGREES</div><div class="tl-track">
     <button class="tl-mark dia" data-art="commence" style="left:${pct(mi(2026,4)+.5)}" aria-label="B.S. Information Technology, May 2026"><span>B.S. IT · MAY '26</span></button>
@@ -1554,7 +1552,6 @@ const TIPS=[
   'Yousef started an Information Security internship at Montclair State in September 2026.',
   'As an infosec intern, Yousef moves users from SMS codes to Duo Push.',
   'Yousef built StudyQuest, a pixel RPG where every battle is a quiz from your own study material.',
-  'Yousef started at Montclair State as an IT Support Technician and became IT Service Desk Supervisor in December 2025.',
   'Yousef keeps 30+ knowledge base articles up to date so every fix is done the same way.',
   'Yousef holds a 4.00 GPA in his M.S. in Cybersecurity.',
   'Yousef made the Dean’s List every semester of his B.S. in Information Technology.',
