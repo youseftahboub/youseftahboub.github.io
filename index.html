@@ -641,7 +641,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
     <i class="mcur" id="mcur" aria-hidden="true"></i>
     <button class="mi" data-go="home" style="--r:-2deg"><b>HOME</b><small>OVERVIEW</small></button>
     <button class="mi" data-go="timeline" style="--r:-5deg"><b>TIMELINE</b><small>EXPERIENCE + SCHOOL</small></button>
-    <button class="mi" data-go="intel" style="--r:2deg"><b>INTEL</b><small>ACHIEVEMENTS + RESEARCH</small></button>
+    <button class="mi" data-go="intel" style="--r:2deg"><b>INTEL</b><small>PROJECTS + RESEARCH</small></button>
     <button class="mi" data-go="stats" style="--r:3deg"><b>STATS</b><small>SKILLS + TOOLS</small></button>
     <button class="mi secret" data-go="archive" style="--r:-7deg" hidden><b>ARCHIVE</b><small>UNLOCKED</small></button>
     <button class="rec-mini" data-rec>RECRUITER MODE ⇢</button>
@@ -717,7 +717,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
 
     <!-- INTEL -->
     <section class="sec" data-sec="intel" hidden>
-      <h3 class="g-head rise" style="--i:0">ACHIEVEMENTS</h3>
+      <h3 class="g-head rise" style="--i:0">PROJECTS &amp; ACHIEVEMENTS</h3>
       <div class="feats" id="feats"></div>
       <h3 class="g-head rise" style="--i:2">LIVE DEMO</h3>
       <div class="demo rise" style="--i:3" id="demo">
@@ -812,6 +812,7 @@ a.c-v{text-decoration:underline;text-decoration-color:var(--red);text-decoration
       <div class="sh-side">
         <section><h3 class="sh-h">EDUCATION</h3><div class="sh-list" id="rEdu"></div></section>
         <section><h3 class="sh-h">PUBLICATIONS</h3><ul class="sh-pubs" id="rPubs"></ul></section>
+        <section><h3 class="sh-h">PROJECTS</h3><ul class="sh-pubs"><li><a href="https://youseftahboub.github.io/studyquest" target="_blank" rel="noopener">StudyQuest</a>: pixel RPG study game that turns Quizlet sets and slides into quiz battles, with Claude-written questions and spaced repetition<span class="pd">DEC 2026</span></li></ul></section>
         <section><h3 class="sh-h">SKILLS</h3><dl class="sh-skills" id="rSkills"></dl></section>
       </div>
     </div>
@@ -1233,6 +1234,21 @@ const ACH=[{
     {src:'gallery/mfa-poster.webp',title:'The Poster',tag:'Analyzing MFA Through Cryptographic Security Properties',date:'CSIT 567',
      note:'Objective, test-lab diagram, and results from three attacks on TOTP and push-based MFA.'}
   ]
+},{
+  kicker:'PERSONAL PROJECT · OPEN SOURCE',
+  title:'StudyQuest',
+  body:'A retro pixel RPG where every battle is a quiz built from your own study material. Monsters ask the questions, and the only way to level up is to answer correctly.',
+  pts:['Imports Quizlet sets, PowerPoints, and PDFs; with a Claude API key, AI writes exam-style questions from the slides.',
+       'Spaced repetition: cards you miss come back more often until you master them, tracked per deck.',
+       'Turn-based quiz battles, four level-gated zones with guardian bosses, abilities, crafting, and three save slots.',
+       'All pixel art and chiptune music are generated in code. Built with Phaser and Vite; runs on desktop and phone.'],
+  links:[['PLAY IT ↗','https://youseftahboub.github.io/studyquest',''],['SOURCE CODE ↗','https://github.com/youseftahboub/studyquest','alt']],
+  photos:[
+    {src:'gallery/studyquest-battle.webp',title:'StudyQuest battle',tag:'A monster asks what DDoS means',date:'DEC 2026',
+     note:'Battles are quizzes: pick the right definition to strike, miss and the monster hits back.'},
+    {src:'gallery/studyquest-town.webp',title:'Studyville',tag:'The starting town',date:'DEC 2026',
+     note:'The town hub with a clinic, shop, library, and training hall, plus a minimap.'}
+  ]
 }];
 function buildFeats(){
   const box=$('#feats');box.innerHTML='';
@@ -1263,9 +1279,9 @@ const nowIdx=mi(now.getFullYear(),now.getMonth())+(now.getDate()-1)/31;
 
 const JOBS=[
   {org:'Montclair State University',role:'IT Desktop Technician',place:'Montclair, NJ',when:'NOV 2026 — PRESENT',s:mi(2026,10),e:'now',short:'DESKTOP TECH',art:'desktop',r:'.4deg',
-   pts:[],skills:['ServiceNow','Digital Imaging']},
+   pts:['Perform advanced diagnostics, imaging, and deployment of university devices, ensuring correct configuration and data integrity.','Deliver end-to-end support across hardware, software, and peripherals, including desktops, laptops, printers, and A/V equipment.','Manage asset lifecycle tasks such as data transfers, device returns, and inventory tracking in line with IT procedures.'],skills:['ServiceNow','Digital Imaging']},
   {org:'Montclair State University',role:'Information Security Intern',place:'Montclair, NJ',when:'SEP 2026 — PRESENT',s:mi(2026,8),e:'now',short:'INFOSEC INTERN',art:'infosec',r:'-.5deg',
-   pts:[],skills:['Google Security','Workday']},
+   pts:['Administer Duo MFA in the Duo Admin Panel: verify user identities, update registered phones, and issue Duo passcodes.','Migrate users from SMS passcodes to Duo Push, retiring a weaker second factor.','Tested Workday Student for vulnerabilities and potential attack vectors.'],skills:['Duo Admin','Workday','Google Security']},
   {org:'Montclair State University',role:'IT Service Desk Supervisor',place:'Montclair, NJ',when:'DEC 2025 — PRESENT',s:mi(2025,11),e:'now',short:'SERVICE DESK SUPERVISOR',art:'night',r:'-.6deg',
    pts:['Enforce identity-verification and access control policies for password resets and MFA enrollment for 3,600+ users.','Triage and resolve incidents in ServiceNow, escalating account and access issues.','Hire, train, and supervise 30–40 student technicians on identity-verification procedures.','Maintain 30+ knowledge base articles standardizing troubleshooting and access procedures.'],skills:['ServiceNow','Instructure Canvas']},
   {org:'Pure Technology Inc.',role:'Systems Architecture Intern',place:'Montclair, NJ',when:'JUL 2025 — DEC 2025',s:mi(2025,6),e:mi(2026,0),short:'SYSTEMS INTERN',art:'wire',r:'.5deg',
@@ -1335,7 +1351,7 @@ function buildPapers(){
 const STATS=[
   {name:'COMMUNICATION',rank:'LV 4',lv:4,why:'Turns technical requirements into blueprints for non-technical stakeholders; fluent in Arabic and English, intermediate in Korean.'},
   {name:'SUPPORT',rank:'LV 5',lv:5,why:'Triages and resolves incidents in ServiceNow for 3,600+ users, escalating account and access issues.'},
-  {name:'SECURITY',rank:'LV 4',lv:4,why:'Enforces identity verification and MFA policy daily; M.S. in Cybersecurity at a 4.00 GPA with published MFA research.'},
+  {name:'SECURITY',rank:'LV 4',lv:4,why:'Administers Duo MFA, moves users from SMS to Push, and tests Workday Student for weaknesses; 4.00 GPA M.S. in Cybersecurity with published MFA research.'},
   {name:'LEADERSHIP',rank:'LV 4',lv:4,why:'Hires, trains, and supervises 30–40 student technicians; Certified ScrumMaster.'},
   {name:'SYSTEMS',rank:'LV 3',lv:3,why:'Mapped backend architecture, data flows, and database logic at Pure Technology.'}
 ];
@@ -1536,6 +1552,8 @@ const TIPS=[
   'Yousef hires and trains 30–40 student technicians on identity-verification procedures.',
   'Yousef is co-developing a Qwen-based LLM that detects phishing emails and explains the threat.',
   'Yousef started an Information Security internship at Montclair State in September 2026.',
+  'As an infosec intern, Yousef moves users from SMS codes to Duo Push.',
+  'Yousef built StudyQuest, a pixel RPG where every battle is a quiz from your own study material.',
   'Yousef started at Montclair State as an IT Support Technician and became IT Service Desk Supervisor in December 2025.',
   'Yousef keeps 30+ knowledge base articles up to date so every fix is done the same way.',
   'Yousef holds a 4.00 GPA in his M.S. in Cybersecurity.',
